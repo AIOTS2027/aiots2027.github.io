@@ -399,6 +399,8 @@ a:hover { color: var(--blue-pop); text-decoration: underline; }
   transition: background 0.3s;
 }
 .nav-name { color: rgba(255,255,255,0.8); font-size: 13px; font-weight: 500; }
+.nav-acns-logo { color: rgba(255,255,255,0.6); font-size: 11px; font-weight: 600; letter-spacing: 0.04em; border-left: 1px solid rgba(255,255,255,0.2); padding-left: 10px; text-decoration: none; transition: color 0.3s; }
+.nav-acns-logo:hover { color: #fff; text-decoration: none; }
 .nav-links { display: flex; align-items: center; gap: 0; margin-left: auto; margin-right: 12px; }
 .nav-links a {
   color: rgba(255,255,255,0.58); font-size: 13px;
@@ -677,6 +679,7 @@ section { scroll-margin-top: 60px; background: #FAF7F2; }
   <div class="nav-brand">
     <span class="nav-badge">AIoTS</span>
     <span class="nav-name">2027 · 9th International Workshop</span>
+    <a href="https://acns2027.isg.rhul.ac.uk/" target="_blank" rel="noopener" class="nav-acns-logo" aria-label="ACNS 2027">ACNS 2027</a>
   </div>
   <div class="nav-links">
     <a href="#about" class="nav-hide-sm">About</a>
@@ -742,7 +745,7 @@ section { scroll-margin-top: 60px; background: #FAF7F2; }
 </section>
 <script>
   (() => {
-    const deadline = Date.parse('2027-03-23T12:00:00Z');
+    const deadline = Date.parse('2027-01-21T11:59:00Z');
 
     function updateCountdowns() {
       const secondsLeft = Math.max(0, Math.floor((deadline - Date.now()) / 1000));
@@ -806,6 +809,12 @@ section { scroll-margin-top: 60px; background: #FAF7F2; }
     <div class="dates-grid">
       <div class="dates-card">
         <div class="dates-head"><span class="dates-head-title">Submission Round 1</span></div>
+        <div class="date-row deadline"><span class="date-ev">Paper Submission</span><span class="date-v">20 January 2027</span></div>
+        <div class="date-row"><span class="date-ev">Notification</span><span class="date-v">20 February 2027</span></div>
+        <div class="date-row"><span class="date-ev">Camera-Ready</span><span class="date-v">10 March 2027</span></div>
+      </div>
+      <div class="dates-card">
+        <div class="dates-head"><span class="dates-head-title">Submission Round 2</span></div>
         <div class="date-row deadline"><span class="date-ev">Paper Submission</span><span class="date-v">22 March 2027</span></div>
         <div class="date-row"><span class="date-ev">Notification</span><span class="date-v">22 April 2027</span></div>
         <div class="date-row"><span class="date-ev">Camera-Ready</span><span class="date-v">12 May 2027</span></div>
@@ -837,7 +846,7 @@ section { scroll-margin-top: 60px; background: #FAF7F2; }
       <div class="topic-chip"><div class="topic-dot"></div><span class="topic-text">Embedded systems and firmware security</span></div>
       <div class="topic-chip"><div class="topic-dot"></div><span class="topic-text">Privacy-preserving machine learning techniques</span></div>
       <div class="topic-chip"><div class="topic-dot"></div><span class="topic-text">Cyber threat intelligence for AI and IIoT/CPS</span></div>
-      <div class="topic-chip"><div class="topic-dot"></div><span class="topic-text">Security of agentic and autonomous AI systems in industrial settings: excessive agency,scope enforcement, and execution-layer containment</span></div>
+      <div class="topic-chip"><div class="topic-dot"></div><span class="topic-text">Security of agentic and autonomous AI systems in industrial settings: excessive agency, scope enforcement, and execution-layer containment</span></div>
       <div class="topic-chip"><div class="topic-dot"></div><span class="topic-text">Security of large language models and foundation models in IIoT/CPS operations</span></div>
       <div class="topic-chip"><div class="topic-dot"></div><span class="topic-text">Assurance, certification, and evidence for AI-enabled industrial systems</span></div>
       <div class="topic-chip"><div class="topic-dot"></div><span class="topic-text">AI-assisted adversary emulation, red teaming, and attack generation</span></div>
@@ -940,17 +949,17 @@ section { scroll-margin-top: 60px; background: #FAF7F2; }
     <div class="reg-grid">
       <div class="reg-card">
         <div class="reg-card-title">Registration</div>
-        <div class="reg-card-body">Discounted rates until approximately TBA, 2027. Covers all AIoTS sessions and ACNS 2027 proceedings.</div>
-        <a href="#">Register via ACNS 2027 →</a>
+        <div class="reg-card-body">Covers all AIoTS sessions and ACNS 2027 proceedings.</div>
+        <a href="https://acns2027.isg.rhul.ac.uk/" target="_blank" rel="noopener">Register via ACNS 2027 →</a>
       </div>
       <div class="reg-card">
         <div class="reg-card-title">Standard Registration</div>
         <div class="reg-card-body">Standard rates after the deadline. Includes sessions, proceedings, and social events.</div>
-        <a href="#">Register via ACNS 2027 →</a>
+        <a href="https://acns2027.isg.rhul.ac.uk/" target="_blank" rel="noopener">Register via ACNS 2027 →</a>
       </div>
       <div class="reg-card">
         <div class="reg-card-title">Author Registration</div>
-        <div class="reg-card-body">Each accepted paper requires at least one author registeration before the camera-ready deadline.</div>
+        <div class="reg-card-body">Each accepted paper requires at least one author registration before the camera-ready deadline.</div>
         <a href="https://easychair.org/conferences/?conf=aiots2027" target="_blank" rel="noopener">Submit Paper →</a>
       </div>
     </div>
@@ -979,7 +988,7 @@ section { scroll-margin-top: 60px; background: #FAF7F2; }
         <div class="com-card"><div class="com-name">Yan Lin</div><div class="com-aff">University of Derby, UK</div></div>
         <div class="com-card"><div class="com-name">Daisuke Mashima</div><div class="com-aff">Singapore University of Technology and Design, Singapore</div></div>
         <div class="com-card"><div class="com-name">Urbi Chatterjee</div><div class="com-aff">IIT Kanpur, India</div></div>
-        <div class="com-card"><div class="com-name">Bodhisatwa Mazumda</div><div class="com-aff">IIT Indore, India</div></div>
+        <div class="com-card"><div class="com-name">Bodhisatwa Mazumdar</div><div class="com-aff">IIT Indore, India</div></div>
         <div class="com-card"><div class="com-name">Prosanta Gope</div><div class="com-aff">University of Sheffield, UK</div></div>
         <div class="com-card"><div class="com-name">Haitham Mahmoud</div><div class="com-aff">Fujitsu Research of Europe, UK</div></div>
         <div class="com-card"><div class="com-name">Inderjeet Singh</div><div class="com-aff">Fujitsu Research of Europe, UK</div></div>
