@@ -399,6 +399,8 @@ a:hover { color: var(--blue-pop); text-decoration: underline; }
   transition: background 0.3s;
 }
 .nav-name { color: rgba(255,255,255,0.8); font-size: 13px; font-weight: 500; }
+.nav-acns-logo { color: rgba(255,255,255,0.6); font-size: 11px; font-weight: 600; letter-spacing: 0.04em; border-left: 1px solid rgba(255,255,255,0.2); padding-left: 10px; text-decoration: none; transition: color 0.3s; }
+.nav-acns-logo:hover { color: #fff; text-decoration: none; }
 .nav-links { display: flex; align-items: center; gap: 0; margin-left: auto; margin-right: 12px; }
 .nav-links a {
   color: rgba(255,255,255,0.58); font-size: 13px;
@@ -675,7 +677,7 @@ section { scroll-margin-top: 60px; background: #FAF7F2; }
 <!-- ════ NAV ════ -->
 <nav class="nav">
   <div class="nav-brand">
-    <a href="/">
+    <a href="https://acns2027.isg.rhul.ac.uk/">
       <img src="https://acns2027.isg.rhul.ac.uk/images/favicons/favicon-32.png" alt="ACNS 2027" width="32" height="32">
     </a>    
     <span class="nav-name">AIOTS 2027 · 9th International Workshop</span>
@@ -704,7 +706,7 @@ section { scroll-margin-top: 60px; background: #FAF7F2; }
     <div class="hero-meta">
       <div class="hero-meta-item">
         <svg width="14" height="14" sc-camel-view-box="0 0 14 14" fill="none"><rect x="1.5" y="2" width="11" height="11" rx="1.5" stroke="currentColor" stroke-width="1.2"></rect><path d="M1.5 6h11M5 1v3M9 1v3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path></svg>
-        June 29th, 2027 
+        28 June – 1 July 2027
       </div>
       <div class="hero-meta-item">
         <svg width="14" height="14" sc-camel-view-box="0 0 14 14" fill="none"><path d="M7 8.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z" stroke="currentColor" stroke-width="1.2"></path><path d="M12 10.5c0 2-2.24 3.5-5 3.5S2 12.5 2 10.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path></svg>
@@ -744,7 +746,7 @@ section { scroll-margin-top: 60px; background: #FAF7F2; }
 </section>
 <script>
   (() => {
-    const deadline = Date.parse('2027-03-23T12:00:00Z');
+    const deadline = Date.parse('2027-01-21T11:59:00Z');
 
     function updateCountdowns() {
       const secondsLeft = Math.max(0, Math.floor((deadline - Date.now()) / 1000));
@@ -808,12 +810,18 @@ section { scroll-margin-top: 60px; background: #FAF7F2; }
     <div class="dates-grid">
       <div class="dates-card">
         <div class="dates-head"><span class="dates-head-title">Submission Round 1</span></div>
+        <div class="date-row deadline"><span class="date-ev">Paper Submission</span><span class="date-v">20 January 2027</span></div>
+        <div class="date-row"><span class="date-ev">Notification</span><span class="date-v">20 February 2027</span></div>
+        <div class="date-row"><span class="date-ev">Camera-Ready</span><span class="date-v">10 March 2027</span></div>
+      </div>
+      <div class="dates-card">
+        <div class="dates-head"><span class="dates-head-title">Submission Round 2</span></div>
         <div class="date-row deadline"><span class="date-ev">Paper Submission</span><span class="date-v">22 March 2027</span></div>
         <div class="date-row"><span class="date-ev">Notification</span><span class="date-v">22 April 2027</span></div>
         <div class="date-row"><span class="date-ev">Camera-Ready</span><span class="date-v">12 May 2027</span></div>
       </div>
   <div class="ws-banner">
-      <div><div class="ws-label">Workshop Day</div><div class="ws-val">June 29th, 2027 </div></div>
+      <div><div class="ws-label">Workshop Day</div><div class="ws-val">28 June – 1 July 2027</div></div>
       <div class="ws-right"><div class="ws-label">Venue</div><div class="ws-val" style="font-size:17px">Royal Holloway, University of London</div></div>
     </div>
   </div>
@@ -839,7 +847,7 @@ section { scroll-margin-top: 60px; background: #FAF7F2; }
       <div class="topic-chip"><div class="topic-dot"></div><span class="topic-text">Embedded systems and firmware security</span></div>
       <div class="topic-chip"><div class="topic-dot"></div><span class="topic-text">Privacy-preserving machine learning techniques</span></div>
       <div class="topic-chip"><div class="topic-dot"></div><span class="topic-text">Cyber threat intelligence for AI and IIoT/CPS</span></div>
-      <div class="topic-chip"><div class="topic-dot"></div><span class="topic-text">Security of agentic and autonomous AI systems in industrial settings: excessive agency,scope enforcement, and execution-layer containment</span></div>
+      <div class="topic-chip"><div class="topic-dot"></div><span class="topic-text">Security of agentic and autonomous AI systems in industrial settings: excessive agency, scope enforcement, and execution-layer containment</span></div>
       <div class="topic-chip"><div class="topic-dot"></div><span class="topic-text">Security of large language models and foundation models in IIoT/CPS operations</span></div>
       <div class="topic-chip"><div class="topic-dot"></div><span class="topic-text">Assurance, certification, and evidence for AI-enabled industrial systems</span></div>
       <div class="topic-chip"><div class="topic-dot"></div><span class="topic-text">AI-assisted adversary emulation, red teaming, and attack generation</span></div>
@@ -870,7 +878,7 @@ section { scroll-margin-top: 60px; background: #FAF7F2; }
     <p class="sec-desc">Indicative schedule — final program announced after notifications.</p>
     <div class="prog-day-header">
       <span class="prog-day-tag">Workshop Day</span>
-      <span class="prog-day-date">29 June 2027 &nbsp;·&nbsp; Royal Holloway, University of London, Egham, UK</span>
+      <span class="prog-day-date">28 June – 1 July 2027 &nbsp;·&nbsp; Royal Holloway, University of London, Egham, UK</span>
     </div>
     <div class="prog-items">
       <div class="prog-item prog-type-admin">
@@ -942,17 +950,17 @@ section { scroll-margin-top: 60px; background: #FAF7F2; }
     <div class="reg-grid">
       <div class="reg-card">
         <div class="reg-card-title">Registration</div>
-        <div class="reg-card-body">Discounted rates until approximately TBA, 2027. Covers all AIoTS sessions and ACNS 2027 proceedings.</div>
-        <a href="#">Register via ACNS 2027 →</a>
+        <div class="reg-card-body">Covers all AIoTS sessions and ACNS 2027 proceedings.</div>
+        <a href="https://acns2027.isg.rhul.ac.uk/" target="_blank" rel="noopener">Register via ACNS 2027 →</a>
       </div>
       <div class="reg-card">
         <div class="reg-card-title">Standard Registration</div>
         <div class="reg-card-body">Standard rates after the deadline. Includes sessions, proceedings, and social events.</div>
-        <a href="#">Register via ACNS 2027 →</a>
+        <a href="https://acns2027.isg.rhul.ac.uk/" target="_blank" rel="noopener">Register via ACNS 2027 →</a>
       </div>
       <div class="reg-card">
         <div class="reg-card-title">Author Registration</div>
-        <div class="reg-card-body">Each accepted paper requires at least one author registeration before the camera-ready deadline.</div>
+        <div class="reg-card-body">Each accepted paper requires at least one author registration before the camera-ready deadline.</div>
         <a href="https://easychair.org/conferences/?conf=aiots2027" target="_blank" rel="noopener">Submit Paper →</a>
       </div>
     </div>
@@ -978,10 +986,10 @@ section { scroll-margin-top: 60px; background: #FAF7F2; }
       <div class="com-grid">
         <div class="com-card"><div class="com-name">Linkang Du</div><div class="com-aff">Xi'an Jiaotong University, China</div></div>
         <div class="com-card"><div class="com-name">Nilufer Tuptuk</div><div class="com-aff">University College London, UK</div></div>
-        <div class="com-card"><div class="com-name">Yan Lin</div><div class="com-aff">University of Derby, UK</div></div>
+        <div class="com-card"><div class="com-name">Yan Lin Aung</div><div class="com-aff">University of Derby, UK</div></div>
         <div class="com-card"><div class="com-name">Daisuke Mashima</div><div class="com-aff">Singapore University of Technology and Design, Singapore</div></div>
         <div class="com-card"><div class="com-name">Urbi Chatterjee</div><div class="com-aff">IIT Kanpur, India</div></div>
-        <div class="com-card"><div class="com-name">Bodhisatwa Mazumda</div><div class="com-aff">IIT Indore, India</div></div>
+        <div class="com-card"><div class="com-name">Bodhisatwa Mazumdar</div><div class="com-aff">IIT Indore, India</div></div>
         <div class="com-card"><div class="com-name">Prosanta Gope</div><div class="com-aff">University of Sheffield, UK</div></div>
         <div class="com-card"><div class="com-name">Haitham Mahmoud</div><div class="com-aff">Fujitsu Research of Europe, UK</div></div>
         <div class="com-card"><div class="com-name">Inderjeet Singh</div><div class="com-aff">Fujitsu Research of Europe, UK</div></div>
@@ -1032,7 +1040,7 @@ section { scroll-margin-top: 60px; background: #FAF7F2; }
   (() => {
     const calendarEvent = {
       title: 'AIoTS 2027: Artificial Intelligence and Industrial IoT Security Workshop',
-      dates: '20270629T090000/20270629T125000',
+      dates: '20270628T090000/20270701T125000',
       timezone: 'Europe/London',
       location: 'Royal Holloway, University of London, Egham, Surrey, UK',
       details: '9th International Workshop on Artificial Intelligence and Industrial IoT Security. Indicative program: 09:00–12:50.',
@@ -1066,8 +1074,8 @@ section { scroll-margin-top: 60px; background: #FAF7F2; }
       'BEGIN:VEVENT',
       'UID:aiots-2027-workshop@aiots2027.github.io',
       `DTSTAMP:${timestamp}`,
-      'DTSTART:20270629T080000Z',
-      'DTEND:20270629T115000Z',
+      'DTSTART:20270628T080000Z',
+      'DTEND:20270701T115000Z',
       `SUMMARY:${escapeIcsText(calendarEvent.title)}`,
       `LOCATION:${escapeIcsText(calendarEvent.location)}`,
       `DESCRIPTION:${escapeIcsText(calendarEvent.details)}`,
